@@ -27,4 +27,5 @@ Professor: Paulo Henrique
 Instituição: Instituto Federal de Educação, Ciência e Tecnologia do Maranhão
 
 **Anexos**
-[Arquivo do Packet Tracer](https://chat.openai.com/c/link-para-o-arquivo.pt)
+
+[Arquivo do Packet Tracer](https://algo/c/link-para-o-arquivo.pt)
