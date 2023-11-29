@@ -39,11 +39,26 @@ d) Entre em modo simulação, realize os testes de Ping entre todos os computado
 ![Equipamentos necessário para o primeiro projeto](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/equipamentos-pj1.jpg)
 
 ### Configuração de Dispositivos
-Instruções para configurar roteadores, switches, computadores, etc.
-Endereçamento IP e configuração de interfaces.
+Os computadores na rede de classe A foram configurados para a rede 10.10.10.0/24, com os IPs de 10.10.10.2 a 10.10.10.11:
+
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede1-pj1.png)
+
+Os computadores na rede de classe B foram configurados para a rede 172.16.10.0/24, com os IPs de 172.16.10.2 a 172.16.10.11:
+
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede2-pj1.png)
+
+Os computadores na rede de classe C foram configurados para a rede 192.168.10.0/24, com os IPs de 192.168.10.2 a 192.168.10.6:
+
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede3-pj1.png)
+
+Para conectar as três redes foi utilizado um roteador, o qual vai funcionar como o gateway. Cada rede se conecta ao roteador em uma porta, seguinto a seguinte configuração:
+
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p1-pj1.png)
+
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj1.png)
+
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p3-pj1.png)
+
 
 ### Simulação de Acesso à Internet
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj1.png)
