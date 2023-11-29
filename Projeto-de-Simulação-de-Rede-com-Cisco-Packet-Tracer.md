@@ -14,52 +14,29 @@ Aluno: Willame Mouzinho
 ## Introdução
 Este Wiki documenta o projeto de simulação de rede realizado como parte da disciplina de Redes de Computadores I do curso de Ciência da Computação. O projeto, conduzido pelo aluno Willame Mouzinho sob a orientação do professor Paulo Henrique, tem como objetivo proporcionar uma experiência prática na configuração e gerenciamento de uma rede de computadores. Utilizando o software Packet Tracer, os participantes terão a oportunidade de aplicar os conceitos aprendidos na disciplina de Redes de Computadores.
 
-## Passos Realizados:
-**Configuração da Rede**
+## Requisitos da Rede
+* 25 PCs com placa x
+* 3 Switches
+* 2 Hubs
+* 1 Roteador
+![Equipamentos necessário para o primeiro projeto](equipamentos-pj1.jpg)
 
-Descrição das etapas de configuração da rede no Packet Tracer.
-Inclusão de detalhes sobre os dispositivos utilizados, endereçamento IP, e configuração de roteadores e switches.
-
-**Testes de Conectividade**
-
-Descrição dos testes de conectividade realizados entre os dispositivos.
-Inclusão de capturas de tela dos testes de ping e análise dos resultados.
-
-**Simulação e Resultados**
-
-Discussão sobre as simulações realizadas no Packet Tracer.
-Inclusão de conclusões, problemas encontrados e soluções implementadas.
-
-
-**Informações Pessoais**
-
-
-Descrição do Projeto
-O projeto de simulação de rede tem como objetivo proporcionar uma experiência prática na configuração e gerenciamento de uma rede de computadores. Utilizando o software Packet Tracer, os participantes terão a oportunidade de aplicar os conceitos aprendidos na disciplina de Redes de Computadores.
-
-Conteúdo
-
-Requisitos do Sistema
-
-Lista de hardware/software necessários para realizar a simulação no Packet Tracer.
-Configuração do Ambiente
-
-Passo a passo para instalação e configuração do Packet Tracer.
-Instruções para criar um novo projeto de simulação.
-Topologia da Rede
-
-Descrição detalhada da topologia de rede utilizada no projeto.
-Justificativa para escolha específica da topologia.
-Configuração de Dispositivos
-
+### Configuração de Dispositivos
 Instruções para configurar roteadores, switches, computadores, etc.
 Endereçamento IP e configuração de interfaces.
-Testes e Validação
 
+### Simulação de Acesso à Internet
+![Configuração](https://github.com/willamemouzinho/network-simulator/tree/main/screenshots/roteador-p4-pj1.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/tree/main/screenshots/roteador-internet1.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/tree/main/screenshots/roteador-internet2.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/tree/main/screenshots/servidor-google.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/tree/main/screenshots)
+
+## Testes e Validação
 Métodos utilizados para testar e validar a funcionalidade da rede.
 Solução de problemas comuns.
-Resultados e Conclusões
 
+## Resultados e Conclusões
 Apresentação dos resultados obtidos durante a simulação.
 Conclusões sobre os desafios enfrentados e lições aprendidas.
 
