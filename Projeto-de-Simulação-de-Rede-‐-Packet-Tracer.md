@@ -1,3 +1,17 @@
+Instituto Federal de Educação, Ciência e Tecnologia do Maranhão
+
+Disciplina: Redes de Computadores I
+
+Professor: Paulo Henrique
+
+Turma: BCC-VI
+
+Aluno: Willame Mouzinho
+
+
+
+
+
 ## Introdução
 Este Wiki documenta o projeto de simulação de rede realizado como parte da disciplina de Redes de Computadores I no Instituto Federal de Educação, Ciência e Tecnologia do Maranhão. O projeto foi conduzido pelo aluno Willame Mouzinho sob a orientação do professor Paulo Henrique.
 
@@ -20,13 +34,7 @@ Inclusão de conclusões, problemas encontrados e soluções implementadas.
 
 **Informações Pessoais**
 
-Aluno: Willame Mouzinho
 
-Disciplina: Redes de Computadores I
-
-Professor: Paulo Henrique
-
-Instituição: Instituto Federal de Educação, Ciência e Tecnologia do Maranhão
 
 
 **Anexos**
