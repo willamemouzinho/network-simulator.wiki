@@ -38,10 +38,7 @@ Descrição do Projeto
 O projeto de simulação de rede tem como objetivo proporcionar uma experiência prática na configuração e gerenciamento de uma rede de computadores. Utilizando o software Packet Tracer, os participantes terão a oportunidade de aplicar os conceitos aprendidos na disciplina de Redes de Computadores.
 
 Conteúdo
-Introdução
 
-Breve explicação sobre a importância da simulação de redes.
-Objetivos específicos do projeto.
 Requisitos do Sistema
 
 Lista de hardware/software necessários para realizar a simulação no Packet Tracer.
@@ -65,21 +62,10 @@ Resultados e Conclusões
 
 Apresentação dos resultados obtidos durante a simulação.
 Conclusões sobre os desafios enfrentados e lições aprendidas.
-Referências
-
-Lista de referências utilizadas durante o desenvolvimento do projeto.
-Como Contribuir
-Caso você queira contribuir para este projeto, siga os passos abaixo:
-
-Faça um fork do repositório.
-Crie uma branch para a sua feature: git checkout -b minha-feature.
-Faça as mudanças e adicione-as ao commit: git commit -m 'Minha nova feature'.
-Faça um push para a sua branch: git push origin minha-feature.
-Abra um pull request.
 
 
 
 
 **Anexos**
 
-[Arquivo do Packet Tracer](https://algo/c/link-para-o-arquivo.pt)
+[Aequivo do Cisco Packet Tracer](https://github.com/willamemouzinho/network-simulator/blob/main/projeto01.pkt)
