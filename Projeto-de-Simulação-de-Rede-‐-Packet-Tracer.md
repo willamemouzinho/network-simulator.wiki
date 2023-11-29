@@ -1,8 +1,7 @@
-# Projeto de Simulação de Rede - Packet Tracer
 ## Introdução
 Este Wiki documenta o projeto de simulação de rede realizado como parte da disciplina de Redes de Computadores I no Instituto Federal de Educação, Ciência e Tecnologia do Maranhão. O projeto foi conduzido pelo aluno Willame Mouzinho sob a orientação do professor Paulo Henrique.
 
-### Passos Realizados:
+## Passos Realizados:
 **Configuração da Rede**
 
 Descrição das etapas de configuração da rede no Packet Tracer.
@@ -22,9 +21,13 @@ Inclusão de conclusões, problemas encontrados e soluções implementadas.
 **Informações Pessoais**
 
 Aluno: Willame Mouzinho
+
 Disciplina: Redes de Computadores I
+
 Professor: Paulo Henrique
+
 Instituição: Instituto Federal de Educação, Ciência e Tecnologia do Maranhão
+
 
 **Anexos**
 
