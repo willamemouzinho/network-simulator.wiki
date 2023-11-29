@@ -24,17 +24,22 @@ Este Wiki documenta o projeto de simulação de rede realizado como parte da dis
 ### Configuração de Dispositivos
 Instruções para configurar roteadores, switches, computadores, etc.
 Endereçamento IP e configuração de interfaces.
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede1-pj1.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede2-pj1.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede3-pj1.png)
 
 ### Simulação de Acesso à Internet
-![Configuração](https://github.com/willamemouzinho/network-simulator/tree/main/screenshots/roteador-p4-pj1.png)
-![Configuração](https://github.com/willamemouzinho/network-simulator/tree/main/screenshots/roteador-internet1.png)
-![Configuração](https://github.com/willamemouzinho/network-simulator/tree/main/screenshots/roteador-internet2.png)
-![Configuração](https://github.com/willamemouzinho/network-simulator/tree/main/screenshots/servidor-google.png)
-![Configuração](https://github.com/willamemouzinho/network-simulator/tree/main/screenshots)
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj1.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet1.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet2.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/servidor-google.png)
 
 ## Testes e Validação
 Métodos utilizados para testar e validar a funcionalidade da rede.
 Solução de problemas comuns.
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping1.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping2.png)
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping3.png)
 
 ## Resultados e Conclusões
 Apresentação dos resultados obtidos durante a simulação.
