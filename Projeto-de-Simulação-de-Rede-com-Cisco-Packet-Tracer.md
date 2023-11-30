@@ -1,4 +1,26 @@
-![Logo do IFMA](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/logo-ifma.png)
+
+<table>
+  <tbody>
+    <tr>
+      <td rowspan="5"><img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/logo-ifma.png" alt="Logo do IFMA" width=""></td>
+      <td>Instituto Federal de Educação, Ciência e Tecnologia do Maranhão</td>
+    </tr>
+    <tr>
+      <td>Disciplina: Redes de Computadores I</td>
+    </tr>
+    <tr>
+      <td>Professor: <a href="https://github.com/agenteph">Paulo Henrique Barbosa</a></td>
+    </tr>
+    <tr>
+      <td>Turma: BCC-VI</td>
+    </tr>
+    <tr>
+      <td>Aluno: Willame Mouzinho</td>
+    </tr>
+  </tbody>
+</table>
+
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/logo-ifma.png" alt="Logo do IFMA" width="">
 
 Instituto Federal de Educação, Ciência e Tecnologia do Maranhão
 
@@ -96,7 +118,7 @@ No roteador do provedor:
 ## Testes e Validação
 O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
 
-<div>
+<div style="display: flex; align-items: flex-start;">
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping1.png" alt="" width="400px">
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping2.png" alt="" width="400px">
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping3.png" alt="" width="400px">
