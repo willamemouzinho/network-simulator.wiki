@@ -109,6 +109,12 @@ Demonstrando o acesso de um computador da empresa ao servidor web:
 
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/internet-pj1.png)
 
+## Resultados e Conclusões
+
+Os resultados dos testes de ping demonstram uma rede robusta e eficiente, sem perda de pacotes em nenhuma das instâncias. O tempo de ida e volta médio permaneceu baixo, indicando uma comunicação rápida e estável entre os dispositivos.
+
+O desempenho consistente observado em todos os testes valida a configuração adequada da topologia da rede e a correta implementação dos endereços IP e configurações de roteamento.
+
 # Etapa 2
 ## Entendendo o Problema
 Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem FILIAIS! E NOVAMENTE o proprietário quer contar com você para ampliar a rede!!!
