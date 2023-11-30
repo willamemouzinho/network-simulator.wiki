@@ -38,7 +38,7 @@ d) Entre em modo simulação, realize os testes de Ping entre todos os computado
 
 ![Equipamentos necessário para o primeiro projeto](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/equipamentos-pj1.jpg)
 
-### Configuração de Dispositivos
+## Configuração de Dispositivos
 A topologia da rede foi baseada no modelo estrela em que os switches funcionaram como ponto centralizador de cada grupo de classe. Os equipamentos foram organizados e interligados via cabo direto.
 
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-pj1.jpg)
@@ -136,9 +136,13 @@ d) Realizar os testes de Ping entre todos os novos computadores e descrever os r
 e) Entre em modo simulação, realize os testes de Ping entre todos os novos computadores e descreva os resultados.
 
 
+## Requisitos da Rede
+
+## Configuração de Dispositivos
+
+## Testes e Validação
+
 ## Resultados e Conclusões
-Apresentação dos resultados obtidos durante a simulação.
-Conclusões sobre os desafios enfrentados e lições aprendidas.
 
 
 
