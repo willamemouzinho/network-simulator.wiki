@@ -92,9 +92,18 @@ No roteador do provedor:
 
 ## Testes e Validação
 O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
+
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping1.png)
+
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping2.png)
+
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping3.png)
+
+![Teste no modo simulação do Packet Tracer](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede1-pj1.gif)
+
+![Teste no modo simulação do Packet Tracer](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede2-pj1.gif)
+
+![Teste no modo simulação do Packet Tracer](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede3-pj1.gif)
 
 Demonstrando o acesso de um computador da empresa ao servidor web:
 
