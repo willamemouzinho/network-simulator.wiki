@@ -43,26 +43,26 @@ d) Entre em modo simulação, realize os testes de Ping entre todos os computado
 ## Configuração de Dispositivos
 A topologia da rede foi baseada no modelo estrela em que os switches funcionaram como ponto centralizador de cada grupo de classe. Os equipamentos foram organizados e interligados via cabo direto.
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-pj1.jpg" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-pj1.jpg" alt="" width="">
 
 Os computadores na rede de classe A foram configurados para a rede 10.10.10.0/24, com os IPs de 10.10.10.2 a 10.10.10.11:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede1-pj1.png" alt="" width="">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede1-pj1.png" alt="" width="426px">
 
 Os computadores na rede de classe B foram configurados para a rede 172.16.10.0/24, com os IPs de 172.16.10.2 a 172.16.10.11:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede2-pj1.png" alt="" width="">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede2-pj1.png" alt="" width="426px">
 
 Os computadores na rede de classe C foram configurados para a rede 192.168.10.0/24, com os IPs de 192.168.10.2 a 192.168.10.6:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede3-pj1.png" alt="" width="">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede3-pj1.png" alt="" width="426px">
 
 Para conectar as três redes foi utilizado um roteador, o qual vai funcionar como o gateway. Cada rede se conecta ao roteador em uma porta, seguinto a seguinte configuração:
 
 <div>
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p1-pj1.png" alt="" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj1.png" alt="" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p3-pj1.png" alt="" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p1-pj1.png" alt="" width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj1.png" alt="" width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p3-pj1.png" alt="" width="426px">
 </div>
 
 ### Simulação de Acesso à Internet
@@ -70,36 +70,36 @@ A fim de simular o acesso a Internet um provedor de Internet e um servidor web f
 
 A comunicação entre a empresa, servidor web e o provedor foi configurada da seguinte forma. No roteador da empresa:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj1.png" alt="" width="">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj1.png" alt="" width="426px">
 
 E no roteador do provedor:
 
 <div>
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet1.png" alt="" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet2.png" alt="" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet1.png" alt="" width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet2.png" alt="" width="426px">
 </div>
 
 Referente ao servidor web a configuração foi:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/servidor-google.png" alt="" width="">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/servidor-google.png" alt="" width="426px">
 
 Todavia, apenas os endereços não não suficientes para que a empresa acesse o servidor web. Para isso é necessário adicionar as rotas da rede do servidor no roteador da empresa EHNOIS e vice-versa. Assim, tem-se:
 
 No roteador da empresa EHNOIS:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-pj1.png" alt="" width="">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-pj1.png" alt="" width="426px">
 
 No roteador do provedor:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj1.png" alt="" width="">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj1.png" alt="" width="426px">
 
 ## Testes e Validação
 O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
 
 <div>
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping1.png" alt="" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping2.png" alt="" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping3.png" alt="" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping1.png" alt="" width="400px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping2.png" alt="" width="400px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping3.png" alt="" width="400px">
 </div>
 
 <div>
@@ -110,8 +110,7 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
 
 Demonstrando o acesso de um computador da empresa ao servidor web:
 
-![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/internet-pj1.png)
-<img src="" alt="" width="">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/internet-pj1.png" alt="" width="426px">
 
 ## Resultados e Conclusões
 
