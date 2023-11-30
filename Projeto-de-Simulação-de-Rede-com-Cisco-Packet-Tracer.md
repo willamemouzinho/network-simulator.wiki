@@ -1,4 +1,3 @@
-
 <table>
   <tbody>
     <tr>
@@ -19,19 +18,6 @@
     </tr>
   </tbody>
 </table>
-
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/logo-ifma.png" alt="Logo do IFMA" width="">
-
-Instituto Federal de Educação, Ciência e Tecnologia do Maranhão
-
-Disciplina: Redes de Computadores I
-
-Professor: [Paulo Henrique](https://github.com/agenteph)
-
-Turma: BCC-VI
-
-Aluno: Willame Mouzinho
-
 
 ## Introdução
 Este Wiki documenta o projeto de simulação de rede realizado como parte da disciplina de Redes de Computadores I do curso de Ciência da Computação. O projeto, conduzido pelo aluno Willame Mouzinho sob a orientação do professor Paulo Henrique, tem como objetivo proporcionar uma experiência prática na configuração e gerenciamento de uma rede de computadores. Utilizando o software Packet Tracer, os participantes terão a oportunidade de aplicar os conceitos aprendidos na disciplina de Redes de Computadores.
@@ -58,14 +44,14 @@ d) Entre em modo simulação, realize os testes de Ping entre todos os computado
 * 2 Hubs
 * 1 Roteador
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/equipamentos-pj1.jpg" alt="Equipamentos necessário para o primeiro projeto" width="500px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/equipamentos-pj1.jpg" alt="Equipamentos necessário para o primeiro projeto" width="600px">
 
 <img src="" alt="" width="">
 
 ## Configuração de Dispositivos
 A topologia da rede foi baseada no modelo estrela em que os switches funcionaram como ponto centralizador de cada grupo de classe. Os equipamentos foram organizados e interligados via cabo direto.
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-pj1.jpg" alt="" width="">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-pj1.jpg" alt="" width="600px">
 
 Os computadores na rede de classe A foram configurados para a rede 10.10.10.0/24, com os IPs de 10.10.10.2 a 10.10.10.11:
 
