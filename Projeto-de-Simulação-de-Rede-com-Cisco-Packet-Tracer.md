@@ -91,11 +91,14 @@ No roteador do provedor:
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj1.png)
 
 ## Testes e Validação
-Métodos utilizados para testar e validar a funcionalidade da rede.
-Solução de problemas comuns.
+O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping1.png)
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping2.png)
 ![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping3.png)
+
+Demonstrando o acesso de um computador da empresa ao servidor web:
+
+![Configuração](https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/internet-pj1.png)
 
 # Etapa 2
 ## Entendendo o Problema
