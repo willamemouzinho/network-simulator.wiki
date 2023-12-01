@@ -108,6 +108,8 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/teste-ping3-pj1.png" alt="Teste usando o comando ping" width="400px">
 </div>
 
+No modo simulação do Packet Tracer:
+
 <div>
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/simulador1-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/simulador2-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
@@ -124,10 +126,12 @@ Os resultados dos testes de ping demonstram uma rede robusta e eficiente, sem pe
 
 O desempenho consistente observado em todos os testes valida a configuração adequada da topologia da rede e a correta implementação dos endereços IP e configurações de roteamento.
 
-**Anexos**
+### Anexos
 
 [Arquivo do Projeto - Parte 1](https://github.com/willamemouzinho/network-simulator/blob/main/projeto-rede-parte1.pkt)
 
+
+***
 
 
 # Parte 2
