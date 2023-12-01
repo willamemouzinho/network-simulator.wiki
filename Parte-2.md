@@ -34,11 +34,13 @@ Os computadores (PC) na rede de classe A foram configurados para a rede 10.10.20
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-pj2.png" alt="Configuração de IP de um computador classe A" width="426px">
 
-Para os notebooks, de classe B, duas redes foram criadas: 172.16.20.0/24 e 172.16.30.0/24. Veja um exemplo de configuração de IP em cada uma das redes:
+Para os notebooks, de classe B, duas redes foram criadas: 172.16.20.0/24 para a sala 1 e a rede 172.16.30.0/24 para a sla 2. Veja um exemplo de configuração de IP em cada uma das redes:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/notebook-sala1-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/notebook-sala2-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
+
+
 
 A fim de interconectar as três redes, usou-se um roteador, designado para operar como gateway. Cada rede se conecta a uma porta específica no roteador, seguindo a configuração a seguir:
 
@@ -70,21 +72,23 @@ E no roteador do prédio principal também:
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-predio1-pj2.png" alt="Configuração das rotas estáticas no roteador do prédio principal" width="426px">
 
 ## Testes e Validação
-O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
-
-<div style="display: flex; align-items: flex-start;">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping1.png" alt="Teste usando o comando ping" width="400px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping2.png" alt="Teste usando o comando ping" width="400px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping3.png" alt="Teste usando o comando ping" width="400px">
-</div>
+Assim como na primeira parte deste projeto o comando ping foi utilizado para testar a comunicação entre os computadores assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.20.1 para hosts dentro da filial e no prédio principal. Os resultados desses teste são mostrados abaixo:
 
 <div>
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede1-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede2-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede3-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/teste-ping1-pj2.png" alt="Teste usando o comando ping" width="400px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/teste-ping2-pj2.png" alt="Teste usando o comando ping" width="400px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/teste-ping3-pj2.png" alt="Teste usando o comando ping" width="400px">
 </div>
 
-Demonstrando o acesso de um computador da empresa ao servidor web da Google:
+No modo de simulação:
+
+<div>
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede1-pj2.gif" alt="Teste no modo simulação do Packet Tracer" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede2-pj2.gif" alt="Teste no modo simulação do Packet Tracer" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede3-pj2.gif" alt="Teste no modo simulação do Packet Tracer" width="">
+</div>
+
+Testando o acesso de um computador da sala 2 da filial ao servidor web da Google:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/acesso-internet-pj2.png" alt="" width="426px">
 
