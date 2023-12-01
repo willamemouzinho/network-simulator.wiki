@@ -94,10 +94,9 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
 
 Demonstrando o acesso de um computador da empresa ao servidor web da Google:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/internet-pj1.png" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/acesso-internet-pj2.png" alt="" width="426px">
 
 ## Resultados e Conclusões
+Os resultados obtidos nos testes indicam que a configuração dos dois prédios e a comunicação entre elas estão adequados. A ausência de perda de pacotes e os tempos de ida e volta consistentemente baixos sugerem uma implementação eficiente das configurações de roteamento e interconexão entre as redes.
 
-Os resultados dos testes de ping demonstram uma rede robusta e eficiente, sem perda de pacotes em nenhuma das instâncias. O tempo de ida e volta médio permaneceu baixo, indicando uma comunicação rápida e estável entre os dispositivos.
-
-O desempenho consistente observado em todos os testes valida a configuração adequada da topologia da rede e a correta implementação dos endereços IP e configurações de roteamento.
+Este cenário de diferentes redes operando sem problemas reforça a eficácia da simulação e configuração realizadas, proporcionando uma experiência prática valiosa. 
