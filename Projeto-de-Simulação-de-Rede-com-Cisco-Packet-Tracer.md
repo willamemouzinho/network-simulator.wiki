@@ -69,7 +69,7 @@ Para conectar as três redes foi utilizado um roteador, o qual vai funcionar com
 
 <div>
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p1-pj1.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj1.png" alt="Configuração interna de IP do roteador da empresa width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj1.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p3-pj1.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
 </div>
 
@@ -99,13 +99,13 @@ E no roteador do provedor:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj1.png" alt="Configuração das rotas estáticas no roteador do provedor" width="426px">
 
-## Testes e Validação
+## Testes
 O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
 
-<div style="display: flex; align-items: flex-start;">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping1.png" alt="Teste usando o comando ping" width="400px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping2.png" alt="Teste usando o comando ping" width="400px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping3.png" alt="Teste usando o comando ping" width="400px">
+<div>
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/teste-ping1-pj1.png" alt="Teste usando o comando ping" width="400px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/teste-ping2-pj1.png" alt="Teste usando o comando ping" width="400px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/teste-ping3-pj1.png" alt="Teste usando o comando ping" width="400px">
 </div>
 
 <div>
@@ -116,9 +116,9 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
 
 Demonstrando o acesso de um computador da empresa ao servidor web da Google:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/internet-pj1.png" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/acesso-internet-pj1.png" alt="" width="426px">
 
-## Resultados e Conclusões
+## Resultados
 
 Os resultados dos testes de ping demonstram uma rede robusta e eficiente, sem perda de pacotes em nenhuma das instâncias. O tempo de ida e volta médio permaneceu baixo, indicando uma comunicação rápida e estável entre os dispositivos.
 
@@ -229,23 +229,6 @@ Demonstrando o acesso de um computador da empresa ao servidor web da Google:
 Os resultados dos testes de ping demonstram uma rede robusta e eficiente, sem perda de pacotes em nenhuma das instâncias. O tempo de ida e volta médio permaneceu baixo, indicando uma comunicação rápida e estável entre os dispositivos.
 
 O desempenho consistente observado em todos os testes valida a configuração adequada da topologia da rede e a correta implementação dos endereços IP e configurações de roteamento.
-
-
-
-## Entendendo o Problema
-
-
-## Requisitos da Rede
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/equipamentos-pj1.jpg" alt="Equipamentos necessário para a segunda parte do projeto" width="600px">
-
-## Configuração de Dispositivos
-
-## Testes e Validação
-
-## Resultados e Conclusões
-
-
-
 
 **Anexos**
 
