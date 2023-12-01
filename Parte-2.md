@@ -26,7 +26,7 @@ Observe novamente que todos os dispositivos na rede foram selecionados ou modifi
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/equipamentos-pj2.png" alt="Equipamentos necessário para a segunda parte do projeto" width="600px">
 
 ## Configuração dos Dispositivos
-A topologia da rede foi modelada seguindo o padrão estrela, onde os switches e os access points desempenharam o papel de pontos centralizadores para cada grupo de classes. Os PCs foram organizados e interligados via cabo direto enquanto os notebooks utilizaram o Wi-Fi conforme decidido pelo proprietário da empresa EHNOIS.
+A topologia da rede foi modelada seguindo o padrão estrela, onde os switches e os access points desempenharam o papel de pontos centralizadores para cada grupo de classes. Os PCs foram organizados e interligados via cabo direto enquanto os notebooks utilizaram o Wi-Fi, conforme decidido pelo proprietário da empresa EHNOIS.
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-pj2.png" alt="Topologia da segunda parte do projeto" width="600px">
 
@@ -34,7 +34,7 @@ Os computadores (PC) na rede de classe A foram configurados para a rede 10.10.20
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-pj2.png" alt="Configuração de IP de um computador classe A" width="426px">
 
-Para os notebooks, de classe B, duas redes foram criada: 172.16.20.0/24 e 172.16.30.0/24. Veja um exemplo de configuração de IP em cada uma das redes:
+Para os notebooks, de classe B, duas redes foram criadas: 172.16.20.0/24 e 172.16.30.0/24. Veja um exemplo de configuração de IP em cada uma das redes:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/notebook-sala1-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
 
@@ -49,7 +49,13 @@ A fim de interconectar as três redes, usou-se um roteador, designado para opera
 </div>
 
 ### Conectando a filial à Internet e ao Prédio Principal da Empresa
-Para comunicar
+A interligação da filial com o meio externo ocorreu através da configuração de IP entre ela e o provedor de internet. Portanto a placa de rede conectada ao provedor ficou assim:
+
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj2.png" alt="Configuração externa de IP do roteador da filial" width="426px">
+
+E na placa de rede roteador do provedor conectada a filial:
+
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-provedor-pj2.png" alt="Configuração externa de IP do roteador da filial" width="426px">
 
 Como a rede do prédio principal da empresa EHNOIS, o provedor e o servidor da Google já estão configurados é preciso apenas adicionar essas rotas ao roteador da filial e atualizar as rotas nos roteadores do provedor e do prédio principal para eles conseguirem se comunicarem com a filial.
 
