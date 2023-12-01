@@ -44,7 +44,7 @@ A fim de interconectar as três redes, usou-se um roteador, designado para opera
 
 <div>
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p1-pj2.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj2.png" alt="Configuração interna de IP do roteador da empresa width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj2.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p3-pj2.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
 </div>
 
@@ -57,31 +57,17 @@ E na placa de rede roteador do provedor conectada a filial:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-provedor-pj2.png" alt="Configuração externa de IP do roteador da filial" width="426px">
 
-Como a rede do prédio principal da empresa EHNOIS, o provedor e o servidor da Google já estão configurados é preciso apenas adicionar essas rotas ao roteador da filial e atualizar as rotas nos roteadores do provedor e do prédio principal para eles conseguirem se comunicarem com a filial.
+Como a rede do prédio principal da empresa EHNOIS, o provedor e o servidor da Google já estão configurados é preciso apenas adicionar essas rotas ao roteador da filial e atualizar as rotas nos roteadores do provedor e do prédio principal para eles conseguirem se comunicarem com a filial. Assim, temos no roteador da da filial:
 
-No roteador da filial:
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-predio2-pj2.png" alt="Configuração das rotas estáticas no roteador da filial" width="426px">
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj2.png" alt="Configuração externa de IP do roteador da filial" width="426px">
+No roteador do provedor, atualizamos para:
 
-E no roteador do provedor:
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj2.png" alt="Configuração das rotas estáticas no roteador do provedor" width="426px">
 
-<div>
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet1.png" alt="Configuração de IP do roteador do provedor" width="426px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet2.png" alt="Configuração das rotas estáticas" width="426px">
-</div>
+E no roteador do prédio principal também:
 
-
-Todavia, apenas os endereços não não suficientes para que a rede da empresa acesse o servidor web. Para isso é necessário adicionar as rotas da rede do servidor no roteador da empresa EHNOIS, e vice-versa. Assim, temos no roteador da empresa EHNOIS:
-
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-pj1.png" alt="Configuração das rotas estáticas no roteador da empresa" width="426px">
-
-E no roteador do provedor:
-
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj1.png" alt="Configuração das rotas estáticas no roteador do provedor" width="426px">
-
-
-### Conectando a filial ao primeiro prédio à Internet
-
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-predio1-pj2.png" alt="Configuração das rotas estáticas no roteador do prédio principal" width="426px">
 
 ## Testes e Validação
 O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
