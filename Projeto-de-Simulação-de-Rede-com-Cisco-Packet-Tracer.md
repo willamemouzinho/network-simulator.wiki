@@ -109,9 +109,9 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
 </div>
 
 <div>
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede1-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede2-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede3-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/simulador1-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/simulador2-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/simulador3-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
 </div>
 
 Demonstrando o acesso de um computador da empresa ao servidor web da Google:
@@ -159,7 +159,7 @@ Observe novamente que todos os dispositivos na rede foram selecionados ou modifi
 ## Configuração dos Dispositivos
 A topologia da rede foi modelada seguindo o padrão estrela, onde os switches e os access points desempenharam o papel de pontos centralizadores para cada grupo de classes. Os PCs foram organizados e interligados via cabo direto enquanto os notebooks utilizaram o Wi-Fi, conforme decidido pelo proprietário da empresa EHNOIS.
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-pj2.png" alt="Topologia da segunda parte do projeto" width="600px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-predio2-pj2.png" alt="Topologia da segunda parte do projeto" width="600px">
 
 Os computadores (PC) na rede de classe A foram configurados para a rede 10.10.20.0/24, com os IPs de 10.10.20.3 a 10.10.20.17:
 
@@ -170,6 +170,14 @@ Para os notebooks, de classe B, duas redes foram criadas: 172.16.20.0/24 para a 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/notebook-sala1-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/notebook-sala2-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
+
+A autenticação dos notebooks nessas redes deu-se pela configuração dos access points, sendo um access point destinado para cada sala de reunião. Na sala 1, a configuração foi:
+
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/wifi-sala1-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
+
+Já na sala 2, temos:
+
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/wifi-sala2-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
 
 A fim de interconectar as três redes, usou-se um roteador, designado para operar como gateway. Cada rede se conecta a uma porta específica no roteador, seguindo a configuração a seguir:
 
@@ -212,9 +220,8 @@ Assim como na primeira parte deste projeto o comando ping foi utilizado para tes
 No modo de simulação:
 
 <div>
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede1-pj2.gif" alt="Teste no modo simulação do Packet Tracer" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede2-pj2.gif" alt="Teste no modo simulação do Packet Tracer" width="">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede3-pj2.gif" alt="Teste no modo simulação do Packet Tracer" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/simulador1-pj2.gif" alt="Teste no modo simulação do Packet Tracer" width="">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/simulador2-pj2.gif" alt="Teste no modo simulação do Packet Tracer" width="">
 </div>
 
 Testando o acesso de um computador da sala 2 da filial ao servidor web da Google:
@@ -228,9 +235,8 @@ Este cenário de diferentes redes operando sem problemas reforça a eficácia da
 
 Veja abaixo a estrutura final deste projeto.
 
-
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-final.png" alt="Topologia final do projeto" width="100%">
 
-`Anexo`
+### Anexos
 
 [Arquivo do Projeto - Parte 2](https://github.com/willamemouzinho/network-simulator/blob/main/projeto-rede-parte2.pkt)
