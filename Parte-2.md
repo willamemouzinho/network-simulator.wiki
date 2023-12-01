@@ -1,7 +1,7 @@
 
 # Parte 2
 
-## Entendendo o Problema
+## Ampliando a Empresa
 Na Empresa EHNOS, o proprietário “É o cara” gostou muito do seu trabalho e toda a rede está funcionando perfeitamente! A empresa cresceu tanto que agora tem filiais! E novamente o proprietário quer contar com você para ampliar a rede!!!
 
 A empresa agora conta com um novo prédio que agora é uma filial! E ele pediu para você que quer uma nova rede no segundo prédio com novamente 25 computadores.
@@ -39,8 +39,6 @@ Para os notebooks, de classe B, duas redes foram criadas: 172.16.20.0/24 para a 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/notebook-sala1-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/notebook-sala2-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
-
-
 
 A fim de interconectar as três redes, usou-se um roteador, designado para operar como gateway. Cada rede se conecta a uma porta específica no roteador, seguindo a configuração a seguir:
 
