@@ -48,12 +48,14 @@ A fim de interconectar as três redes, usou-se um roteador, designado para opera
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p3-pj2.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
 </div>
 
-### Conectando a rede  à Internet
-A fim de simular o acesso a Internet, um provedor de Internet e um servidor web foram adicionados ao projeto. Esse provedor foi representado por um roteador que se comunica com o roteador da empresa EHNOIS por meio de fibra óptica. O servidor web foi conectado ao roteador do provedor e vai servir para hospedar o site da Google. Logo, quando um PC da empresa EHNOIS acessar a URL www.google.com pelo Web Browser do Packet Tracer ele vai conseguir visualizar o HTML da Google.
+### Conectando a filial à Internet e ao Prédio Principal da Empresa
+Para comunicar
 
-Para a realização desse cenário, a comunicação entre a empresa, servidor web e o provedor foi configurada da seguinte forma. No roteador da empresa:
+Como a rede do prédio principal da empresa EHNOIS, o provedor e o servidor da Google já estão configurados é preciso apenas adicionar essas rotas ao roteador da filial e atualizar as rotas nos roteadores do provedor e do prédio principal para eles conseguirem se comunicarem com a filial.
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj1.png" alt="Configuração externa de IP do roteador da empresa" width="426px">
+No roteador da filial:
+
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj2.png" alt="Configuração externa de IP do roteador da filial" width="426px">
 
 E no roteador do provedor:
 
@@ -62,9 +64,6 @@ E no roteador do provedor:
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet2.png" alt="Configuração das rotas estáticas" width="426px">
 </div>
 
-Referente ao servidor da Google, a identificação foi:
-
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/servidor-google.png" alt="Configuração de IP do servidor da Google" width="426px">
 
 Todavia, apenas os endereços não não suficientes para que a rede da empresa acesse o servidor web. Para isso é necessário adicionar as rotas da rede do servidor no roteador da empresa EHNOIS, e vice-versa. Assim, temos no roteador da empresa EHNOIS:
 
@@ -73,6 +72,10 @@ Todavia, apenas os endereços não não suficientes para que a rede da empresa a
 E no roteador do provedor:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj1.png" alt="Configuração das rotas estáticas no roteador do provedor" width="426px">
+
+
+### Conectando a filial ao primeiro prédio à Internet
+
 
 ## Testes e Validação
 O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
