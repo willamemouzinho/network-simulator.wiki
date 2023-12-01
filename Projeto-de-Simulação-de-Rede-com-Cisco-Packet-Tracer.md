@@ -31,9 +31,9 @@ O proprietário disse em uma conversa com você que são 25 computadores. E ele 
 Tome nota:
 
 * A rede deverá ter endereços LAN das três classes:
-* * Rede 1 – 10 computadores, Classe A;
-* * Rede 2 – 10 computadores, Classe B;
-* * Rede 3 – 5 computadores, Classe C.
+* * Rede 1: 10 computadores com IP de classe A;
+* * Rede 2: 10 computadores com IP de classe B;
+* * Rede 3: 5 computadores com IP de classe C.
 * Interligar a rede com 2 Hubs e 3 Switches.
 
 ## Requisitos da Rede
