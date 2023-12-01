@@ -20,7 +20,7 @@
 </table>
 
 ## Introdução
-Este Wiki documenta o projeto de simulação de rede realizado como parte da disciplina de Redes de Computadores I do curso de Ciência da Computação. O projeto, conduzido pelo aluno Willame Mouzinho sob a orientação do professor Paulo Henrique, tem como objetivo proporcionar uma experiência prática na configuração e gerenciamento de uma rede de computadores. Utilizando o software Packet Tracer, os participantes terão a oportunidade de aplicar os conceitos aprendidos na disciplina de Redes de Computadores.
+Este Wiki documenta o projeto de simulação de rede realizado como parte da disciplina de Redes de Computadores I do curso de Ciência da Computação. O projeto, conduzido pelo aluno Willame Mouzinho sob a orientação do professor Paulo Henrique, tem como objetivo proporcionar uma experiência prática na configuração e gerenciamento de uma rede de computadores. Utilizando o software Packet Tracer, terei a oportunidade de aplicar os conceitos aprendidos na disciplina de Redes de Computadores I.
 
 # Parte 1
 ## Entendendo o Problema
