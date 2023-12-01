@@ -34,23 +34,21 @@ Os computadores (PC) na rede de classe A foram configurados para a rede 10.10.20
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-pj2.png" alt="Configuração de IP de um computador classe A" width="426px">
 
-Para os notebooks, de classe B, duas redes 172.16.10.0/24 foi a identificação selecionada, com os IPs variando de 172.16.10.2 a 172.16.10.11:
+Para os notebooks, de classe B, duas redes foram criada: 172.16.20.0/24 e 172.16.30.0/24. Veja um exemplo de configuração de IP em cada uma das redes:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede2-pj1.png" alt="Configuração de IP de um computador classe B" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/notebook-sala1-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
 
-Já os computadores na rede de classe C foram configurados para a rede 192.168.10.0/24, com os IPs de 192.168.10.2 a 192.168.10.6:
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/notebook-sala2-pj2.png" alt="Configuração de IP de um notebook classe B" width="426px">
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede3-pj1.png" alt="Configuração de IP de um computador classe C" width="426px">
-
-Para conectar as três redes foi utilizado um roteador, o qual vai funcionar como o gateway. Cada rede se conecta ao roteador em uma porta, de acordo com a seguinte configuração:
+A fim de interconectar as três redes, usou-se um roteador, designado para operar como gateway. Cada rede se conecta a uma porta específica no roteador, seguindo a configuração a seguir:
 
 <div>
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p1-pj1.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj1.png" alt="Configuração interna de IP do roteador da empresa width="426px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p3-pj1.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p1-pj2.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj2.png" alt="Configuração interna de IP do roteador da empresa width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p3-pj2.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
 </div>
 
-### Simulação de Acesso à Internet
+### Conectando a rede  à Internet
 A fim de simular o acesso a Internet, um provedor de Internet e um servidor web foram adicionados ao projeto. Esse provedor foi representado por um roteador que se comunica com o roteador da empresa EHNOIS por meio de fibra óptica. O servidor web foi conectado ao roteador do provedor e vai servir para hospedar o site da Google. Logo, quando um PC da empresa EHNOIS acessar a URL www.google.com pelo Web Browser do Packet Tracer ele vai conseguir visualizar o HTML da Google.
 
 Para a realização desse cenário, a comunicação entre a empresa, servidor web e o provedor foi configurada da seguinte forma. No roteador da empresa:
