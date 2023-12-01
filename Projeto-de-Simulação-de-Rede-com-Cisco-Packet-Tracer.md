@@ -74,9 +74,9 @@ Para conectar as três redes foi utilizado um roteador, o qual vai funcionar com
 </div>
 
 ### Simulação de Acesso à Internet
-A fim de simular o acesso a Internet um provedor de Internet e um servidor web foram adicionados ao projeto. Esse provedor está representado por um roteador que se cominica com o roteador da empresa EHNOIS por meio de fibra óptica. O servidor web foi conectado ao roteador do provedor e vai servir para hospedar o site da google. Logo, quando um PC da empresa EHNOIS acessar a url www.google.com pelo Web Browser do Packet Tracer ele vai conseguir visualizar o html da Google.
+A fim de simular o acesso a Internet, um provedor de Internet e um servidor web foram adicionados ao projeto. Esse provedor foi representado por um roteador que se comunica com o roteador da empresa EHNOIS por meio de fibra óptica. O servidor web foi conectado ao roteador do provedor e vai servir para hospedar o site da Google. Logo, quando um PC da empresa EHNOIS acessar a URL www.google.com pelo Web Browser do Packet Tracer ele vai conseguir visualizar o HTML da Google.
 
-A comunicação entre a empresa, servidor web e o provedor foi configurada da seguinte forma. No roteador da empresa:
+Para a realização desse cenário, a comunicação entre a empresa, servidor web e o provedor foi configurada da seguinte forma. No roteador da empresa:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj1.png" alt="Configuração externa de IP do roteador da empresa" width="426px">
 
@@ -87,17 +87,15 @@ E no roteador do provedor:
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet2.png" alt="Configuração das rotas estáticas" width="426px">
 </div>
 
-Referente ao servidor web a configuração foi:
+Referente ao servidor da Google, a identificação foi:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/servidor-google.png" alt="Configuração de IP do servidor da Google" width="426px">
 
-Todavia, apenas os endereços não não suficientes para que a empresa acesse o servidor web. Para isso é necessário adicionar as rotas da rede do servidor no roteador da empresa EHNOIS e vice-versa. Assim, tem-se:
-
-No roteador da empresa EHNOIS:
+Todavia, apenas os endereços não não suficientes para que a rede da empresa acesse o servidor web. Para isso é necessário adicionar as rotas da rede do servidor no roteador da empresa EHNOIS, e vice-versa. Assim, temos no roteador da empresa EHNOIS:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-pj1.png" alt="Configuração das rotas estáticas no roteador da empresa" width="426px">
 
-No roteador do provedor:
+E no roteador do provedor:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj1.png" alt="Configuração das rotas estáticas no roteador do provedor" width="426px">
 
@@ -105,9 +103,9 @@ No roteador do provedor:
 O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
 
 <div style="display: flex; align-items: flex-start;">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping1.png" alt="" width="400px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping2.png" alt="" width="400px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping3.png" alt="" width="400px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping1.png" alt="Teste usando o comando ping" width="400px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping2.png" alt="Teste usando o comando ping" width="400px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/test-ping3.png" alt="Teste usando o comando ping" width="400px">
 </div>
 
 <div>
@@ -116,7 +114,7 @@ O famoso comando ping foi utilizado para testar a comunicação entre os computa
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rede3-pj1.gif" alt="Teste no modo simulação do Packet Tracer" width="">
 </div>
 
-Demonstrando o acesso de um computador da empresa ao servidor web:
+Demonstrando o acesso de um computador da empresa ao servidor web da Google:
 
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/internet-pj1.png" alt="" width="426px">
 
