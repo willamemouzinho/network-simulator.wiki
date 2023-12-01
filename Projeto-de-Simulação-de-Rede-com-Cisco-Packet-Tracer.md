@@ -30,47 +30,47 @@ O proprietário disse em uma conversa com você que são 25 computadores. E ele 
 
 Tome nota:
 
-a) A rede deverá ter endereços LAN das três classes: Rede 1 – 10 computadores, Classe A; Rede 2 – 10 computadores, Classe B; Rede 3 – 5 computadores, Classe C.
-
-b) Interligar a rede com 2 Hubs e 3 Switches.
-
-c) Realizar os testes de Ping entre todos os computadores e descrever os resultados (Resposta ou Tempo Esgotado).
-
-d) Entre em modo simulação, realize os testes de Ping entre todos os computadores e descreva os resultados.
+* A rede deverá ter endereços LAN das três classes:
+* * Rede 1 – 10 computadores, Classe A;
+* * Rede 2 – 10 computadores, Classe B;
+* * Rede 3 – 5 computadores, Classe C.
+* Interligar a rede com 2 Hubs e 3 Switches.
 
 ## Requisitos da Rede
-* 25 PCs com placa x
-* 3 Switches
-* 2 Hubs
-* 1 Roteador
+* 25 PCs Windows com uma placa de rede para conexão Gigabit Ethernet (PT-HOST-NM-1CGE). 
+* 3 Switches com no mínimo 10 portas para conexão Gigabit Ethernet (PT-SWITCH-NM-1CGE).
+* 2 Hubs com no mínimo 4 portas para conexão Gigabit Ethernet (PT-REPEATER-NM-1CGE).
+* 1 Roteador com no mínimo três placas de rede para conexão Gigabit Ethernet (PT-ROUTER-NM-1CGE) e uma placa para conexão fibra óptica (PT-ROUTER-NM-1FFE).
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/equipamentos-pj1.jpg" alt="Equipamentos necessário para o primeiro projeto" width="600px">
+Observe que todos os dispositivos na rede foram selecionados ou modificados para trabalharem no padrão Gigabit Ethernet, pois desejamos uma comunicação veloz.
+
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/equipamentos-pj1.jpg" alt="Equipamentos necessário para a primeira parte do projeto" width="600px">
 
 <img src="" alt="" width="">
 
-## Configuração de Dispositivos
+## Configuração dos Dispositivos
 A topologia da rede foi baseada no modelo estrela em que os switches funcionaram como ponto centralizador de cada grupo de classe. Os equipamentos foram organizados e interligados via cabo direto.
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-pj1.jpg" alt="" width="600px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-pj1.jpg" alt="Topologia da primeira parte do projeto" width="600px">
 
 Os computadores na rede de classe A foram configurados para a rede 10.10.10.0/24, com os IPs de 10.10.10.2 a 10.10.10.11:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede1-pj1.png" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede1-pj1.png" alt="Configuração de IP de um computador classe A" width="426px">
 
-Os computadores na rede de classe B foram configurados para a rede 172.16.10.0/24, com os IPs de 172.16.10.2 a 172.16.10.11:
+Na rede de classe B, 172.16.10.0/24 foi a identificação selecionada, com os IPs variando de 172.16.10.2 a 172.16.10.11:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede2-pj1.png" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede2-pj1.png" alt="Configuração de IP de um computador classe B" width="426px">
 
-Os computadores na rede de classe C foram configurados para a rede 192.168.10.0/24, com os IPs de 192.168.10.2 a 192.168.10.6:
+Já os computadores na rede de classe C foram configurados para a rede 192.168.10.0/24, com os IPs de 192.168.10.2 a 192.168.10.6:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede3-pj1.png" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/pc-rede3-pj1.png" alt="Configuração de IP de um computador classe C" width="426px">
 
-Para conectar as três redes foi utilizado um roteador, o qual vai funcionar como o gateway. Cada rede se conecta ao roteador em uma porta, seguinto a seguinte configuração:
+Para conectar as três redes foi utilizado um roteador, o qual vai funcionar como o gateway. Cada rede se conecta ao roteador em uma porta, de acordo com a seguinte configuração:
 
 <div>
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p1-pj1.png" alt="" width="426px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj1.png" alt="" width="426px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p3-pj1.png" alt="" width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p1-pj1.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p2-pj1.png" alt="Configuração interna de IP do roteador da empresa width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p3-pj1.png" alt="Configuração interna de IP do roteador da empresa" width="426px">
 </div>
 
 ### Simulação de Acesso à Internet
@@ -78,28 +78,28 @@ A fim de simular o acesso a Internet um provedor de Internet e um servidor web f
 
 A comunicação entre a empresa, servidor web e o provedor foi configurada da seguinte forma. No roteador da empresa:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj1.png" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj1.png" alt="Configuração externa de IP do roteador da empresa" width="426px">
 
 E no roteador do provedor:
 
 <div>
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet1.png" alt="" width="426px">
-  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet2.png" alt="" width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet1.png" alt="Configuração de IP do roteador do provedor" width="426px">
+  <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-internet2.png" alt="Configuração das rotas estáticas" width="426px">
 </div>
 
 Referente ao servidor web a configuração foi:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/servidor-google.png" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/servidor-google.png" alt="Configuração de IP do servidor da Google" width="426px">
 
 Todavia, apenas os endereços não não suficientes para que a empresa acesse o servidor web. Para isso é necessário adicionar as rotas da rede do servidor no roteador da empresa EHNOIS e vice-versa. Assim, tem-se:
 
 No roteador da empresa EHNOIS:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-pj1.png" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-pj1.png" alt="Configuração das rotas estáticas no roteador da empresa" width="426px">
 
 No roteador do provedor:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj1.png" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj1.png" alt="Configuração das rotas estáticas no roteador do provedor" width="426px">
 
 ## Testes e Validação
 O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
@@ -148,6 +148,7 @@ e) Entre em modo simulação, realize os testes de Ping entre todos os novos com
 
 
 ## Requisitos da Rede
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/equipamentos-pj1.jpg" alt="Equipamentos necessário para a segunda parte do projeto" width="600px">
 
 ## Configuração de Dispositivos
 
