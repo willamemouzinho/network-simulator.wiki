@@ -76,9 +76,11 @@ Para conectar as três redes foi utilizado um roteador, o qual vai funcionar com
 ### Simulação de Acesso à Internet
 A fim de simular o acesso a Internet, um provedor de Internet e um servidor web foram adicionados ao projeto. Esse provedor foi representado por um roteador que se comunica com o roteador da empresa EHNOIS por meio de fibra óptica. O servidor web foi conectado ao roteador do provedor e vai servir para hospedar o site da Google. Logo, quando um PC da empresa EHNOIS acessar a URL www.google.com pelo Web Browser do Packet Tracer ele vai conseguir visualizar o HTML da Google.
 
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-final-pj1.jpg" alt="Conexão da empresa com o provedor" width="100%">
+
 Para a realização desse cenário, a comunicação entre a empresa, servidor web e o provedor foi configurada da seguinte forma. No roteador da empresa:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots//roteador-p4-pj1.png" alt="Configuração externa de IP do roteador da empresa" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/roteador-p4-pj1.png" alt="Configuração externa de IP do roteador da empresa" width="426px">
 
 E no roteador do provedor:
 
@@ -230,7 +232,7 @@ No modo de simulação:
 
 Testando o acesso de um computador da sala 2 da filial ao servidor web da Google:
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/acesso-internet-pj2.png" alt="" width="426px">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/acesso-internet-pj2.png" alt="Teste de acesso a URL www.google.com pelo web browser de uma máquina" width="426px">
 
 ## Resultados e Conclusões
 Os resultados obtidos nos testes indicam que a configuração dos dois prédios e a comunicação entre elas estão adequados. A ausência de perda de pacotes e os tempos de ida e volta consistentemente baixos sugerem uma implementação eficiente das configurações de roteamento e interconexão entre as redes.
@@ -239,7 +241,7 @@ Este cenário de diferentes redes operando sem problemas reforça a eficácia da
 
 Veja abaixo a estrutura final deste projeto.
 
-<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-final.png" alt="Topologia final do projeto" width="100%">
+<img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/topologia-final-pj2.png" alt="Topologia final do projeto" width="100%">
 
 ### Anexos
 
