@@ -213,7 +213,7 @@ E no roteador do prédio principal também:
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-predio1-pj2.png" alt="Configuração das rotas estáticas no roteador do prédio principal" width="426px">
 
 ## Testes e Validação
-Assim como na primeira parte deste projeto o comando ping foi utilizado para testar a comunicação entre os computadores assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.20.1 para hosts dentro da filial e no prédio principal. Os resultados desses teste são mostrados abaixo:
+Assim como na primeira parte deste projeto o comando ping foi utilizado para testar a comunicação entre os computadores assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.20.2 (PC 1 do Prédio 2) para hosts dentro da filial e no prédio principal. Os resultados desses teste são mostrados abaixo:
 
 <div>
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/teste-ping1-pj2.png" alt="Teste usando o comando ping" width="400px">
