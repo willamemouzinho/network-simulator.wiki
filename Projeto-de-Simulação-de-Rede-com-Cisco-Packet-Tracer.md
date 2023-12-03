@@ -100,7 +100,7 @@ E no roteador do provedor:
 <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/rotas-internet-pj1.png" alt="Configuração das rotas estáticas no roteador do provedor" width="426px">
 
 ## Testes e Validação
-O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.1 para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
+O famoso comando ping foi utilizado para testar a comunicação entre os computadores da rede assim como o modo de simulação do próprio Packet Tracer. A realização desses testes deu-se utilizando a máquina 10.10.10.2 (PC 1 do prédio 1) para hosts de classe A, B e C. Os resultados desses teste são mostrados abaixo:
 
 <div>
   <img src="https://github.com/willamemouzinho/network-simulator/blob/main/screenshots/teste-ping1-pj1.png" alt="Teste usando o comando ping" width="400px">
